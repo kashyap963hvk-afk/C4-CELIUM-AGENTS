@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ```text
 flowchart LR
 U[You] --> G[Gateway - api namespace]
@@ -13,3 +14,7 @@ LK[Linkerd mTLS]
 HB[Hubble logs]
 end
 ```
+=======
+# C4-CELIUM-AGENTS
+Zero-trust networking for multi-agent AI systems on Kubernetes. Each agent runs in an isolated pod, with Cilium eBPF default-deny policies, Linkerd mTLS encryption and Hubble audit logs. Agents can only talk over explicitly allowed paths.
+>>>>>>> cb0e270d9601b3e1fefc09a072104eda9436d7a8
